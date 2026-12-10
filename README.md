@@ -3,6 +3,8 @@
 **Incoming quality monitoring: which supplier's or part's defect rate has really shifted, when it began, and by
 how much.**
 
+![The Quality Monitor dashboard overview, running on the simulated sample data](docs/dashboard.jpg)
+
 It reads incoming inspection results, one row per inspected lot, and keeps three things up to date:
 
 1. **Rates**: defect rate, PPM and lot rejection rate by supplier, part and month, with a defect Pareto.
