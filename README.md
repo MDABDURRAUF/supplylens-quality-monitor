@@ -3,6 +3,8 @@
 **Incoming quality monitoring: which supplier's or part's defect rate has really shifted, when it began, and by
 how much.**
 
+**[Try the live dashboard](https://supplylens-quality-monitor.streamlit.app)** — runs in your browser on simulated data, nothing to install.
+
 ![The Quality Monitor dashboard overview, running on the simulated sample data](docs/dashboard.jpg)
 
 It reads incoming inspection results, one row per inspected lot, and keeps three things up to date:
