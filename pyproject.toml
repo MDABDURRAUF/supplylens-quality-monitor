@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "supplylens-quality-monitor"
+version = "0.1.0"
+description = "Incoming quality monitoring: control charts, CUSUM and EWMA alerts with a change-point estimate, supplier scorecards and sampling plans."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Md Abdur Rauf" }]
+keywords = ["supplier quality", "incoming inspection", "control chart", "CUSUM", "EWMA", "acceptance sampling", "supply chain"]
+dependencies = ["numpy>=1.24", "pandas>=2.0"]
+
+[project.optional-dependencies]
+app = ["streamlit>=1.50", "plotly>=5.20"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+quality-monitor = "quality_monitor.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
